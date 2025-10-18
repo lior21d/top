@@ -4,7 +4,7 @@ Process::Process(const std::string& pid) : m_pid(pid)
 {
     initUser();
     initName();
-    initPrio();
+    initPrioNice();
 }
 
 
